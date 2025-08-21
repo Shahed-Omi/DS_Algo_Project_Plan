@@ -1,0 +1,37 @@
+{
+  "data": [
+    { "order": 1, "category": "Basic Structures", "algo": "Array", "project": "Word counter", "concept": "Loops, indexing, iteration" },
+    { "order": 1, "category": "Basic Structures", "algo": "2D Array / Matrix", "project": "Tic-Tac-Toe / Minesweeper grid", "concept": "Nested loops, grid manipulation" },
+    { "order": 1, "category": "Basic Structures", "algo": "String", "project": "Caesar cipher / Text manipulator", "concept": "String operations, slicing, concatenation" },
+    { "order": 1, "category": "Basic Structures", "algo": "Sorting", "project": "Leaderboard / Arrange cards", "concept": "Bubble/Insertion/Selection sort" },
+    { "order": 1, "category": "Basic Structures", "algo": "Searching", "project": "Find player in leaderboard", "concept": "Linear/Binary search" },
+
+    { "order": 2, "category": "Stacks & Queues", "algo": "Stack", "project": "Undo/Redo text editor", "concept": "LIFO principle, push/pop" },
+    { "order": 2, "category": "Stacks & Queues", "algo": "Queue", "project": "Task scheduler / Printer queue", "concept": "FIFO principle, enqueue/dequeue" },
+    { "order": 2, "category": "Stacks & Queues", "algo": "Deque", "project": "Sliding window / Browser history", "concept": "Double-ended operations" },
+
+    { "order": 3, "category": "Linked Lists", "algo": "Singly Linked List", "project": "Music playlist manager", "concept": "Dynamic insertion/deletion, traversal" },
+    { "order": 3, "category": "Linked Lists", "algo": "Doubly Linked List", "project": "Playlist with back & forward navigation", "concept": "Bi-directional traversal" },
+    { "order": 3, "category": "Linked Lists", "algo": "Circular Linked List", "project": "Round robin scheduling", "concept": "Circular traversal" },
+
+    { "order": 4, "category": "Trees", "algo": "Binary Tree", "project": "Expression evaluation", "concept": "Tree traversal (inorder, preorder, postorder)" },
+    { "order": 4, "category": "Trees", "algo": "Binary Search Tree (BST)", "project": "Dictionary / Phonebook", "concept": "Efficient search & insertion" },
+    { "order": 4, "category": "Trees", "algo": "Heap", "project": "Priority queue / Leaderboard", "concept": "Heapify, max/min-heap" },
+    { "order": 4, "category": "Trees", "algo": "Trie", "project": "Autocomplete system", "concept": "Prefix search, dictionary storage" },
+
+    { "order": 5, "category": "Graphs", "algo": "Graph Representation", "project": "Social network graph", "concept": "Adjacency list/matrix" },
+    { "order": 5, "category": "Graphs", "algo": "DFS", "project": "Maze solver", "concept": "Recursive stack traversal" },
+    { "order": 5, "category": "Graphs", "algo": "BFS", "project": "Shortest path in unweighted graph", "concept": "Queue-based traversal" },
+    { "order": 5, "category": "Graphs", "algo": "Dijkstra", "project": "GPS shortest path", "concept": "Greedy algorithm, priority queue" },
+    { "order": 5, "category": "Graphs", "algo": "Bellman-Ford", "project": "Network routing", "concept": "Dynamic programming, negative weights" },
+    { "order": 5, "category": "Graphs", "algo": "Floyd-Warshall", "project": "All pairs shortest paths", "concept": "Dynamic programming, adjacency matrix" },
+    { "order": 5, "category": "Graphs", "algo": "Minimum Spanning Tree (Prim/Kruskal)", "project": "Network cable optimization", "concept": "Greedy algorithm" },
+
+    { "order": 6, "category": "Advanced", "algo": "Dynamic Programming", "project": "Knapsack problem / Fibonacci", "concept": "Optimal substructure, memoization" },
+    { "order": 6, "category": "Advanced", "algo": "Greedy Algorithms", "project": "Activity selection / Huffman coding", "concept": "Local vs global optimum" },
+    { "order": 6, "category": "Advanced", "algo": "Backtracking", "project": "N-Queens / Sudoku solver", "concept": "DFS with constraint checks" },
+    { "order": 6, "category": "Advanced", "algo": "Divide and Conquer", "project": "Merge Sort / Quick Sort", "concept": "Recursion, subproblem breakdown" },
+    { "order": 6, "category": "Advanced", "algo": "Graph Coloring", "project": "Map coloring problem", "concept": "Backtracking, constraints" }
+  ]
+
+}
